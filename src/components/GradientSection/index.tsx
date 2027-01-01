@@ -22,7 +22,7 @@ export const GradientSection: FC = () => {
     copy(gradient);
   };
   return (
-    <main className="color-section">
+    <section className="color-section">
       <ColorCard gradientColor={palette.currentGradient} />
       <Controls
         onGenerate={handleGenerate}
@@ -30,6 +30,6 @@ export const GradientSection: FC = () => {
         onCopy={handleCopy}
         isGradient
       />
-    </main>
+    </section>
   );
 };

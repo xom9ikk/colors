@@ -52,7 +52,7 @@ export const Menu: FC<IMenu> = ({ onClick, isOpen }) => {
           <a className="menu__button" href="https://fonts.xom9ik.com" target="_blank" rel="noopener noreferrer">
             <div className="logo__square logo__square--external" />
             <span className="logo__text">
-              FontXoms
+              Fonts
             </span>
           </a>
         </div>
