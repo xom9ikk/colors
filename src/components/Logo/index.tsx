@@ -9,7 +9,7 @@ export const Logo: FC<ILogo> = ({ isMenuOpened }) => (
   <Link className={`logo ${isMenuOpened ? 'logo--menu-open' : ''}`} to="/">
     <div className="logo__square" />
     <span className="logo__text">
-      ColorXoms
+      Colors
     </span>
   </Link>
 );
